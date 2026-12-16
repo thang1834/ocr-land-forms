@@ -1,3 +1,5 @@
+**English** | [Tiếng Việt](README-vi.md)
+
 # OCR Land Forms — Vietnamese Parcel Form Pipeline (Sample)
 
 A clean, runnable sample of the OCR pipeline pattern used for Vietnamese
